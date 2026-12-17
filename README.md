@@ -1,30 +1,37 @@
-# Portfolio Projects
+# ✈️ British Airways Customer Reviews Dashboard
 
-### Connect with Me: [LinkedIn](https://www.linkedin.com/in/niahyelleg/) 
+<p>
+  <img src="https://img.shields.io/badge/Excel%20Power%20Query-2ECC71?style=flat-square&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tableau-7B2FF7?style=flat-square&logo=tableau&logoColor=white" />
+</p>
 
 ---
 
-## 📊 Project Overview
-This project focuses on identifying service gaps in British Airways' operations. I analyzed thousands of reviews to see how specific service categories impact the "Value for Money" score.
+## 📊 Project overview
+This project looks for service gaps in British Airways' operations. I analyzed thousands of customer reviews to see how specific service categories affect the "Value for Money" score.
 
-### 🛠️ Tech Stack
-- [x] **Data Cleaning:** Excel (Power Query)
-- [x] **Data Visualization:** Tableau / Power BI
+## 🛠️ Tech stack
+- [x] **Data cleaning:** Excel (Power Query)
+- [x] **Data visualization:** Tableau
 - [x] **Documentation:** Markdown
 
----
-
-## 📈 Dashboard Preview
-[Customer Review Dashboard](British_Arlines.twbx)
-<img width="1202" height="682" alt="Screenshot 2026-02-10 at 2 27 44 PM" src="https://github.com/user-attachments/assets/3a704eef-d023-48a3-8cc5-988ac678372b" />
-
-### 🔍 Key Metrics Tracked
-* **Value for Money:** Correlation between ticket price and passenger satisfaction.
-* **Ground Service vs. In-Flight:** Identifying if delays happen on the tarmac or in the air.
-* **Global Sentiment:** Reviews filtered by **Continent** to see regional performance.
+## 📁 Files
+| File | What it is |
+|:--|:--|
+| `British_Arlines.twbx` | Packaged Tableau workbook (open in Tableau Public or Desktop) |
+| `ba_reviews.csv` | Review data with ratings for each service category |
+| `Countries.csv` | Country to continent lookup used for regional filters |
 
 ---
 
-## 💡 Key Findings
-* **Food vs. Value:** Passengers are 30% more likely to rate "Value for Money" poorly if the Food Continent rating is below 3 stars.
-* **Ground Service:** This was the highest-rated category in European routes but lowest in North American routes.
+## 📈 Dashboard preview
+<img width="1202" height="682" alt="British Airways reviews dashboard" src="https://github.com/user-attachments/assets/3a704eef-d023-48a3-8cc5-988ac678372b" />
+
+## 🔍 Key metrics tracked
+* **Value for Money:** how ticket price relates to passenger satisfaction
+* **Ground Service vs. In-Flight:** whether problems happen on the ground or in the air
+* **Global sentiment:** reviews filtered by continent to compare regional performance
+
+## 💡 Key findings
+* **Food vs. value:** passengers are 30% more likely to rate "Value for Money" poorly when the food rating is below 3 stars.
+* **Ground service:** the highest-rated category on European routes but the lowest on North American routes.
